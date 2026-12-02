@@ -10,7 +10,7 @@
       "UserName": "UNITY\\ME023221",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-10T15:07:33.6049958+09:00",
+    "LockDateTime": "2026-12-02T14:59:39.2147423+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\エンジン・ドライブ受払台帳\\ymia_v_engineukebarai.json"
@@ -55,7 +55,7 @@
       "UserName": "UNITY\\ME023221",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-10T15:07:33.6049446+09:00",
+    "LockDateTime": "2026-12-02T14:59:39.2147332+09:00",
     "ModuleType": 7,
     "ToRemoveFiles": [
       "Tables\\tbuhink.json"
@@ -85,7 +85,7 @@
       "UserName": "UNITY\\ME023221",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-10T15:07:33.6048592+09:00",
+    "LockDateTime": "2026-12-02T14:59:39.2147289+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\ymia_v_thatchum.json"
@@ -97,7 +97,16 @@
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T14:59:39.2147751+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\ymia_v_thatchu.json"
+    ]
   },
   {
     "ModuleName": "Tables/部品倉出メニュー",
@@ -129,11 +138,29 @@
   },
   {
     "ModuleName": "TableView/ymia_v_buhin_seikyu_meisai",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T14:59:39.2146533+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\部品お買上げ明細書\\ymia_v_buhin_seikyu_meisai.json"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_buhin_seikyu_header",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T14:59:39.2147221+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\部品お買上げ明細書\\ymia_v_buhin_seikyu_header.json"
+    ]
   },
   {
     "ModuleName": "Tables/材料残高内訳帳",
@@ -514,7 +541,7 @@
       "UserName": "UNITY\\ME023221",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-10T15:07:33.6050062+09:00",
+    "LockDateTime": "2026-12-02T14:59:39.2147559+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\エンジン・ドライブ受払台帳\\ymia_v_engine_drive_daichou_ver_ystm.json"
@@ -527,7 +554,7 @@
       "UserName": "UNITY\\ME023221",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-10T15:07:33.6050021+09:00",
+    "LockDateTime": "2026-12-02T14:59:39.2147504+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\エンジン・ドライブ受払台帳\\ymia_v_engine_drive_daichou_1.json"
